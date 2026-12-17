@@ -24,6 +24,7 @@
     "zustand": "^4.4.7"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@tailwindcss/postcss": "^4.1.11",
     "@types/cytoscape": "^3.19.16",
     "@types/react": "^18.2.48",
@@ -34,8 +35,9 @@
     "@vitest/coverage-v8": "^4.1.8",
     "autoprefixer": "^10.4.17",
     "eslint": "^10.17.0",
-    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.4.5",
+    "globals": "^17.15.0",
     "jsdom": "^24.0.0",
     "postcss": "^8.5.24",
     "tailwindcss": "^4.3.3",
